@@ -1,4 +1,4 @@
-## Hi there 👋
+## I'm Trish, a 24 year old data analyst. I've built several projects over the last 2 years in the field of data.
 
 <!--
 **trishdcruz/trishdcruz** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
