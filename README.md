@@ -1,4 +1,6 @@
-### I'm Trish, a data analyst. I've built several projects over the last 2 years in the field of data.
+### Hi there
+
+I'm Trish, a data analyst specialising in forecasting, data engineering, machine learning and data visualisation. Over the last two years, I've built several projects in the field of data and offered consulting services as a freelancer.
 
 <!--
 **trishdcruz/trishdcruz** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
