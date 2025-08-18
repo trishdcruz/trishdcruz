@@ -1,4 +1,4 @@
-### Hi there
+# Hi there
 
 I'm Trish, a data analyst specialising in forecasting, data engineering, machine learning and data visualisation. Over the last two years, I've built several projects in the field of data and offered consulting services as a freelancer.
 
